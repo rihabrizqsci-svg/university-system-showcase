@@ -112,6 +112,8 @@
 - وجدت مشكلة في النسخة التجريبية؟ افتح [بلاغًا (Issue)](../../issues/new/choose).
 - أعجبك المشروع؟ ادعمه بنجمة ⭐
 
+📞 للتواصل وطلب عرض لجامعتك: **رحاب النويصري** · <bdi dir="ltr">0928206043</bdi>
+
 </div>
 
 ---
@@ -122,7 +124,7 @@
 
 **Live demo:** [control1-demo.netlify.app](https://control1-demo.netlify.app). Log in with `admin@uni.test`, `registrar@uni.test`, `finance@uni.test`, `teacher@uni.test` or `student@uni.test`, password `Demo@2026`. All data is fictional.
 
-> This is a showcase repository only. The source code is private and is not published here. Questions and feedback are welcome in Discussions and Issues.
+> This is a showcase repository only. The source code is private and is not published here. Questions and feedback are welcome in Discussions and Issues. Contact: Rehab Al-Nuwaisri, 0928206043.
 
 ---
 
